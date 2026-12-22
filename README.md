@@ -1,0 +1,46 @@
+# hi, i'm vedika
+
+Computer science student at the University of Maryland, specializing in cybersecurity. I'm a Cyber Security Intern on the Identity & Access Management team at Exelon, and I'm CompTIA Security+ certified.
+
+[Portfolio](https://v-bajpai.github.io) · [LinkedIn](https://www.linkedin.com/in/vedikabajpai) · [Email](mailto:vedikabajpai@gmail.com)
+
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/v-bajpai/OTTO"><img src="assets/otto.jpg" alt="OTTO's simulation and savings projection screens"></a>
+      <h3><a href="https://github.com/v-bajpai/OTTO">OTTO</a></h3>
+      <p>A money management agent that predicts overdrafts, holds suspicious transfers, and moves idle cash to savings. Built with Raveena Ananth at Technica 2026.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Cloudflare Workers</code> <code>Nessie API</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/v-bajpai/datamap"><img src="assets/datamap.jpg" alt="DataMap's map of the services that receive an app's data"></a>
+      <h3><a href="https://github.com/v-bajpai/datamap">DataMap</a></h3>
+      <p>Scans an app's code and maps which outside services receive user data, with the exact file and line as evidence. Hackathon finalist, built with Raveena Ananth.</p>
+      <p><code>Python</code> <code>JavaScript</code> <code>MCP</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/trippy-tacos.jpg" alt="Trippy Tacos' map of local events beside a ranked list">
+      <h3>Trippy Tacos</h3>
+      <p>Helps a local taco truck find its next stop with a heatmap of local events. I built an event scraper for it with a Project LIFT team. The code is private.</p>
+      <p><code>Next.js</code> <code>React</code> <code>Supabase</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://umdcoffee.vercel.app/about"><img src="assets/coffee-club.jpg" alt="The Coffee Club at UMD website's About page"></a>
+      <h3><a href="https://github.com/Open-Sourcery-UMD/umdcoffee">Coffee Club @ UMD</a></h3>
+      <p>A website for one of UMD's largest student organizations, built with the Open Sourcery team. I made the first version of its FAQ section. <a href="https://umdcoffee.vercel.app/about">See it live</a>.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code></p>
+    </td>
+  </tr>
+</table>
+
+**Also:** [UMD Class Monitor](https://github.com/v-bajpai/umd-class-monitor) watches a full class and pings my phone when a seat opens.
+
+## What I work with
+
+**Languages:** Python, JavaScript, TypeScript, Java, C, SQL<br>
+**Web:** React, Next.js, Supabase<br>
+**Security:** identity and access management, access reviews, firewall rules, log analysis, incident response
