@@ -17,7 +17,7 @@ Computer science student at the University of Maryland, specializing in cybersec
     <td width="50%" valign="top">
       <a href="https://github.com/v-bajpai/datamap"><img src="assets/datamap.jpg" alt="DataMap's map of the services that receive an app's data"></a>
       <h3><a href="https://github.com/v-bajpai/datamap">DataMap</a></h3>
-      <p>Scans an app's code and maps which outside services receive user data, with the exact file and line as evidence. Hackathon finalist, built with Raveena Ananth.</p>
+      <p>Scans an app's code and maps which outside services receive user data, with the exact file and line as evidence. Hackathon finalist, built with Raveena Ananth. <a href="https://v-bajpai.github.io/datamap/">Try the demo</a>.</p>
       <p><code>Python</code> <code>JavaScript</code> <code>MCP</code></p>
     </td>
   </tr>
