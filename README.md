@@ -39,9 +39,9 @@ Computer science student at the University of Maryland, specializing in cybersec
 
 ### Smaller projects
 
-- [AI Trading Bot](https://github.com/v-bajpai/ai-trading-bot) scores stock headlines with FinBERT and trades on the mood with fake money. [Demo](https://v-bajpai.github.io/ai-trading-bot/)
-- [Impossible Travel Detector](https://github.com/v-bajpai/impossible-travel) flags logins that are too far apart to be the same person. [Demo](https://v-bajpai.github.io/impossible-travel/)
-- [USB Forensics](https://github.com/v-bajpai/usb-forensics) recovers a deleted file from a USB stick and finds the hidden copy. [Case page](https://v-bajpai.github.io/usb-forensics/)
+- [AI Trading Bot](https://github.com/v-bajpai/ai-trading-bot) scores stock headlines with FinBERT and trades on the mood with fake money. [Try the AI](https://v-bajpai.github.io/ai-trading-bot/)
+- [Impossible Travel Detector](https://github.com/v-bajpai/impossible-travel) catches logins no plane could make and replays them on a 3D globe. [See it](https://v-bajpai.github.io/impossible-travel/)
+- [USB Forensics](https://github.com/v-bajpai/usb-forensics) is a detective game that uses real disk bytes. [Play it](https://v-bajpai.github.io/usb-forensics/)
 - [UMD Class Monitor](https://github.com/v-bajpai/umd-class-monitor) watches a full class and pings my phone when a seat opens.
 
 ## What I work with
