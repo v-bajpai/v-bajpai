@@ -11,7 +11,7 @@ Computer science student at the University of Maryland, specializing in cybersec
     <td width="50%" valign="top">
       <a href="https://github.com/v-bajpai/OTTO"><img src="assets/otto.jpg" alt="OTTO's simulation and savings projection screens"></a>
       <h3><a href="https://github.com/v-bajpai/OTTO">OTTO</a></h3>
-      <p>A money management agent that predicts overdrafts, holds suspicious transfers, and moves idle cash to savings. Built with Raveena Ananth at Technica 2026.</p>
+      <p>A money management agent that predicts overdrafts, holds suspicious transfers, and moves idle cash to savings. Built with Raveena Ananth at Technica 2026. <a href="https://v-bajpai.github.io/OTTO/">Try the demo</a>.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Cloudflare Workers</code> <code>Nessie API</code></p>
     </td>
     <td width="50%" valign="top">
@@ -42,6 +42,9 @@ Computer science student at the University of Maryland, specializing in cybersec
 - [AI Trading Bot](https://github.com/v-bajpai/ai-trading-bot) scores stock headlines with FinBERT and trades on the mood with fake money. [Try the AI](https://v-bajpai.github.io/ai-trading-bot/)
 - [Impossible Travel Detector](https://github.com/v-bajpai/impossible-travel) catches logins no plane could make and replays them on a 3D globe. [See it](https://v-bajpai.github.io/impossible-travel/)
 - [USB Forensics](https://github.com/v-bajpai/usb-forensics) is a detective game that uses real disk bytes. [Play it](https://v-bajpai.github.io/usb-forensics/)
+- [One Hacked Account](https://github.com/v-bajpai/one-hacked-account) shows how far one stolen password can spread, and how removing access shrinks the damage. [Try it](https://v-bajpai.github.io/one-hacked-account/)
+- [Spot the Phish](https://github.com/v-bajpai/spot-the-phish) gives you 60 seconds to sort scam emails from real ones. [Play it](https://v-bajpai.github.io/spot-the-phish/)
+- [Desk Guard](https://github.com/v-bajpai/desk-guard) is an Arduino UNO Q project, still in progress, that alerts my phone when someone touches my desk. [Try the simulation](https://v-bajpai.github.io/desk-guard/)
 - [UMD Class Monitor](https://github.com/v-bajpai/umd-class-monitor) watches a full class and pings my phone when a seat opens.
 
 ## What I work with
