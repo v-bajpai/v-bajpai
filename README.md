@@ -31,7 +31,7 @@ Computer science student at the University of Maryland, specializing in cybersec
     <td width="50%" valign="top">
       <a href="https://umdcoffee.vercel.app/about"><img src="assets/coffee-club.jpg" alt="The Coffee Club at UMD website's About page"></a>
       <h3><a href="https://github.com/Open-Sourcery-UMD/umdcoffee">Coffee Club @ UMD</a></h3>
-      <p>A website for one of UMD's largest student organizations, built with the Open Sourcery team. I made the first version of its FAQ section. <a href="https://umdcoffee.vercel.app/about">See it live</a>.</p>
+      <p>I designed and developed this website for one of UMD's largest student organizations with the Open Sourcery team. It has an interactive coffee shop map, events, a blog, and a partner showcase. <a href="https://umdcoffee.vercel.app/about">See it live</a>.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Vite</code></p>
     </td>
   </tr>
