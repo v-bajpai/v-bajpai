@@ -40,7 +40,7 @@ Computer science student at the University of Maryland, specializing in cybersec
 ### Smaller projects
 
 - [AI Trading Bot](https://github.com/v-bajpai/ai-trading-bot) scores stock headlines with FinBERT and trades on the mood with fake money. [Try the AI](https://v-bajpai.github.io/ai-trading-bot/)
-- [Impossible Travel Detector](https://github.com/v-bajpai/impossible-travel) catches logins no plane could make and replays them on a 3D globe. [See it](https://v-bajpai.github.io/impossible-travel/)
+- [GeoGuard](https://github.com/v-bajpai/impossible-travel) catches logins no plane could make and replays them on a 3D globe. [See it](https://v-bajpai.github.io/impossible-travel/)
 - [USB Forensics](https://github.com/v-bajpai/usb-forensics) is a detective game that uses real disk bytes. [Play it](https://v-bajpai.github.io/usb-forensics/)
 - [One Hacked Account](https://github.com/v-bajpai/one-hacked-account) shows how far one stolen password can spread, and how removing access shrinks the damage. [Try it](https://v-bajpai.github.io/one-hacked-account/)
 - [Spot the Phish](https://github.com/v-bajpai/spot-the-phish) gives you 60 seconds to sort scam emails from real ones. [Play it](https://v-bajpai.github.io/spot-the-phish/)
